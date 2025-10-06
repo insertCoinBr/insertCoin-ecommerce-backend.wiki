@@ -1,4 +1,4 @@
-# 1. Descrição Detalhada das Funcionalidades
+# Descrição Detalhada das Funcionalidades
 
 ## RF01 — Login e Cadastro de Usuários
 
@@ -103,7 +103,7 @@ Prioridade: Alta.
 
 ---
 
-# 3. Diagrama de Caso de Uso (Descrição Textual)
+# Diagrama de Caso de Uso (Descrição Textual)
 
 ### Atores Principais:
 
