@@ -20,7 +20,13 @@ Processos críticos, como a finalização de compras e geração de keys, devem 
 
 ### Indicadores de Desempenho Esperados:
 
-<img width="697" height="192" alt="image" src="https://github.com/user-attachments/assets/07faba0b-84d0-4c17-a24d-dcc44bf50e54" />
+| Métrica                               | Valor Esperado | Ferramenta de Medição       |
+|---------------------------------------|----------------|----------------------------|
+| Tempo médio de resposta (requisições REST) | ≤ 2s           | JMeter                     |
+| Tempo de autenticação (login/cadastro) | ≤ 1.5s         | Postman                    |
+| Taxa de erros (HTTP 5xx)              | ≤ 0.1%         | Logs de API                |
+| Disponibilidade mensal                 | ≥ 99,5%        | Monitoramento de uptime    |
+
 
 ***
 
