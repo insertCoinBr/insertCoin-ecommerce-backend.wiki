@@ -10,9 +10,11 @@ O usuário acessa a tela de login/cadastro.
 Em caso de novo cadastro, insere e-mail e senha válidos.
 O sistema valida os dados e cria uma nova conta.
 Usuários registrados podem autenticar-se informando credenciais válidas.
+
 Fluxo Alternativo: Caso o e-mail já esteja cadastrado ou as credenciais sejam inválidas, o sistema exibe mensagem de erro.
 
 Atores: Usuário.
+
 Critério de Aceitação: O usuário consegue criar uma conta e acessar o sistema com credenciais válidas.
 Prioridade: Alta.
 
@@ -25,9 +27,11 @@ Fluxo Principal:
 O usuário acessa o catálogo.
 Pode digitar o nome de um jogo ou aplicar filtros de gênero/plataforma.
 O sistema retorna os jogos correspondentes.
+
 Fluxo Alternativo: Se não houver resultados, o sistema exibe mensagem informativa.
 
 Atores: Usuário.
+
 Critério de Aceitação: O usuário encontra jogos utilizando barra de busca ou filtros.
 Prioridade: Alta.
 
@@ -42,6 +46,7 @@ Clica em “Adicionar ao carrinho”.
 O sistema confirma a adição e exibe os itens atuais no carrinho.
 
 Atores: Usuário.
+
 Critério de Aceitação: O usuário consegue adicionar e visualizar os itens no carrinho.
 Prioridade: Alta.
 
@@ -54,9 +59,11 @@ Fluxo Principal:
 Usuário finaliza o carrinho e escolhe método de pagamento.
 O sistema processa o pagamento e confirma a transação.
 A confirmação é registrada no histórico de compras.
+
 Fluxo Alternativo: Caso o pagamento falhe, o sistema exibe mensagem de erro e mantém o carrinho ativo.
 
 Atores: Usuário, Sistema de Pagamento (Simulado).
+
 Critério de Aceitação: Transação confirmada e registrada com sucesso.
 Prioridade: Alta.
 
@@ -71,6 +78,7 @@ O sistema gera ou disponibiliza a key correspondente.
 A key é associada à conta do usuário e enviada também por e-mail.
 
 Atores: Usuário, Sistema.
+
 Critério de Aceitação: O usuário recebe a key em sua conta e por e-mail logo após o pagamento.
 Prioridade: Alta.
 
@@ -84,6 +92,7 @@ O usuário acessa o menu “Minhas Compras”.
 O sistema exibe lista com jogos adquiridos, data e método de pagamento.
 
 Atores: Usuário.
+
 Critério de Aceitação: O usuário visualiza todas as compras realizadas anteriormente.
 Prioridade: Média.
 
@@ -98,6 +107,7 @@ Pode cadastrar um novo jogo, editar informações ou remover do catálogo.
 O sistema salva as alterações no banco de dados.
 
 Atores: Administrador.
+
 Critério de Aceitação: O administrador consegue gerenciar o catálogo de jogos com sucesso.
 Prioridade: Alta.
 
