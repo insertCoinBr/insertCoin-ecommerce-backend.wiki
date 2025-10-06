@@ -16,6 +16,7 @@ Fluxo Alternativo: Caso o e-mail já esteja cadastrado ou as credenciais sejam i
 Atores: Usuário.
 
 Critério de Aceitação: O usuário consegue criar uma conta e acessar o sistema com credenciais válidas.
+
 Prioridade: Alta.
 
 ## RF02 — Navegação e Busca de Jogos
@@ -33,6 +34,7 @@ Fluxo Alternativo: Se não houver resultados, o sistema exibe mensagem informati
 Atores: Usuário.
 
 Critério de Aceitação: O usuário encontra jogos utilizando barra de busca ou filtros.
+
 Prioridade: Alta.
 
 ## RF03 — Carrinho de Compras
@@ -48,6 +50,7 @@ O sistema confirma a adição e exibe os itens atuais no carrinho.
 Atores: Usuário.
 
 Critério de Aceitação: O usuário consegue adicionar e visualizar os itens no carrinho.
+
 Prioridade: Alta.
 
 ## RF04 — Pagamento (Cartão de Crédito e Pix)
@@ -65,6 +68,7 @@ Fluxo Alternativo: Caso o pagamento falhe, o sistema exibe mensagem de erro e ma
 Atores: Usuário, Sistema de Pagamento (Simulado).
 
 Critério de Aceitação: Transação confirmada e registrada com sucesso.
+
 Prioridade: Alta.
 
 ## RF05 — Entrega da Key Após Pagamento
@@ -80,6 +84,7 @@ A key é associada à conta do usuário e enviada também por e-mail.
 Atores: Usuário, Sistema.
 
 Critério de Aceitação: O usuário recebe a key em sua conta e por e-mail logo após o pagamento.
+
 Prioridade: Alta.
 
 ## RF06 — Histórico de Compras
@@ -94,6 +99,7 @@ O sistema exibe lista com jogos adquiridos, data e método de pagamento.
 Atores: Usuário.
 
 Critério de Aceitação: O usuário visualiza todas as compras realizadas anteriormente.
+
 Prioridade: Média.
 
 ## RF07 — Gerenciamento de Keys (Administrador)
@@ -109,6 +115,7 @@ O sistema salva as alterações no banco de dados.
 Atores: Administrador.
 
 Critério de Aceitação: O administrador consegue gerenciar o catálogo de jogos com sucesso.
+
 Prioridade: Alta.
 
 ---
