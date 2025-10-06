@@ -1,4 +1,4 @@
-# Versão 1.0.0 – Versão inicial em desenvolvimento
+# Versão 1.0 – Versão inicial em desenvolvimento
 
 ### Histórico de Alterações:
 
