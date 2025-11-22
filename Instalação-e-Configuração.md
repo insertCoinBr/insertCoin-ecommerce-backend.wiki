@@ -35,10 +35,10 @@ Antes de iniciar a instalação do projeto InsertCoin, é necessário garantir q
 
 ### Configuração do Backend (Java)
 
-1. Abra o repositório na IDE
-2. Rode todos os MicroServices (Começe pelo DiscoveryService)
+1. Abra a pasta do projeto via CMD/Windows PowerShell
+2. Utilize o comando `docker-compose up --build`
 
-Os microsserviços estarão disponíveis nas portas configuradas em cada módulo (por padrão, 8080, 8081, etc.) Conforme mostrados na pagina [APIs e Integrações](https://github.com/insertCoinBr/insertCoin-ecommerce-backend/wiki/APIs-e-Integra%C3%A7%C3%B5es).
+Os microsserviços estarão disponíveis nas portas configuradas em cada módulo (por padrão, 8080, 8081. Porém todas sendo acessadas via gateway, porta 8765). Conforme mostrados na pagina [APIs e Integrações](https://github.com/insertCoinBr/insertCoin-ecommerce-backend/wiki/APIs-e-Integra%C3%A7%C3%B5es).
 
 ### Configuração do FrontEnd (JavaScript)
 
@@ -46,5 +46,3 @@ Os microsserviços estarão disponíveis nas portas configuradas em cada módulo
 2. Inicie o Cliente Expo
 3. Escaneie o QR Code no console
 4. Teste o APP
-
-As telas que não estam linkadas via navigate ainda estão em desenvolvimento, elas serão adicionadas em atualizações futuras.
