@@ -1,7 +1,5 @@
 # Pré-requisitos
 
-### Pré-requisitos
-
 Antes de iniciar a instalação do projeto InsertCoin, é necessário garantir que o ambiente de desenvolvimento contenha os seguintes softwares e dependências instaladas:
 
 ## Backend (Java – Microsserviços)
