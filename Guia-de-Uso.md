@@ -430,3 +430,84 @@ Imagem
 <img width="315" height="697" alt="image" src="https://github.com/user-attachments/assets/ce1873ad-62c1-4e80-aa35-8561e92462ca" />
 
 
+9. Perfil
+
+Ao entrar na parte do perfil o usuário terá algumas funcionalidades.
+
+Apresentado na Tela
+
+1-Botão 
+
+-Voltar, volta para a página a qual você estava antes de abrir os detalhes do produto
+
+2-Foto do perfil, com nome da conta e o email cadastrados
+
+3-Conta
+
+Botões
+
+-Dados pessoais
+
+-Trocar senha
+
+-Excluir conta
+
+4-Moeda
+
+Seleção da moeda
+
+5-Favoritos
+
+Botão
+
+-Lista de desejos
+
+6-Informações
+
+Botões
+
+-Termos de uso
+
+-Perguntar frequentes
+
+-Créditos
+
+7-Sessão
+
+8-Barra de navegação
+
+Botões
+
+-Notificação
+
+-Início
+
+-Pedidos
+
+-Carrinho
+
+Imagem
+
+<img width="269" height="608" alt="image" src="https://github.com/user-attachments/assets/d413d256-a912-4e3a-bd34-108aea59a3b7" />
+
+
+Encerramento de Sessão
+
+Imagem
+
+<img width="269" height="613" alt="image" src="https://github.com/user-attachments/assets/6b1db90a-997b-448d-9bf4-afa8217e4ed4" />
+
+
+Troca de Senha
+
+Imagem
+
+<img width="283" height="613" alt="image" src="https://github.com/user-attachments/assets/fb0d9d53-f716-49dc-be3f-a66a55f71b3e" />
+
+
+Dados Pessoais
+
+Imagem
+
+<img width="279" height="602" alt="image" src="https://github.com/user-attachments/assets/57fb2f87-dce2-4fd3-8000-a50a52c4bc8c" />
+
