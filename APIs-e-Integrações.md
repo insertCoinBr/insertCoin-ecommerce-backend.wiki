@@ -141,7 +141,14 @@ Exemplo 1: Conversão de Moedas
 
 Retorno:
 ```
-
+{
+    "id": 1,
+    "source": "USD",
+    "target": "BRL",
+    "conversionRate": 5.3524,
+    "convertedValue": 1070.48,
+    "enviroment": "Currency service on port: 8100 - Source: Local Database"
+}
 ```
 
 Exemplo 2: Chamada de Informações do Usuário que esta logado
@@ -153,7 +160,23 @@ curl -X GET http://localhost:8765/auth/me
 
 Retorno:
 ```
-
+{
+    "id": "4a9e2299-6439-4d90-858d-9fb1e65a3269",
+    "name": "ManagerStore",
+    "email": "manager@email.com",
+    "active": true,
+    "point": 0,
+    "roles": [
+        "ROLE_MANAGER_STORE"
+    ],
+    "permissions": [
+        "CLIENTS_ADMIN",
+        "PROMOTIONS_ADMIN",
+        "ORDERS_ADMIN",
+        "PRODUCTS_ADMIN",
+        "EMPLOYEES_ADMIN"
+    ]
+}
 ```
 
 Exemplo 3: Login do Usuário
@@ -169,7 +192,7 @@ curl -X POST http://localhost:8765/auth/signin
 
 Retorno:
 ```
-
+{
+    "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJyb2xlcyI6WyJNQU5BR0VSX1NUT1JFIl0sImlkIjoiNGE5ZTIyOTktNjQzOS00ZDkwLTg1OGQtOWZiMWU2NWEzMjY5IiwiZW1haWwiOiJtYW5hZ2VyQGVtYWlsLmNvbSIsImlhdCI6MTc2MzkwODAxOSwiZXhwIjoxNzYzOTk0NDE5fQ.KfwyePXrmACbE23sNsVUK7xA6-hW2sKFlyeX6_dZD5w"
+}
 ```
-
-Retorno:
