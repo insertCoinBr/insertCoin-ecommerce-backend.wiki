@@ -25,6 +25,7 @@ Imagem
 
 <img width="275" height="493" alt="image" src="https://github.com/user-attachments/assets/af5cdff1-8ea0-442a-ae8f-0df84417d9c5" />
 
+
 2. Criar Conta
 
 A tela de Criar Conta permite que o usuário inicie seu cadastro no aplicativo.
@@ -46,6 +47,7 @@ Ações disponíveis
 Imagem
 
 <img width="243" height="521" alt="image" src="https://github.com/user-attachments/assets/742fd678-4c2e-4f34-a709-66738fb7e898" />
+
 
 3. Criar Senha
 
@@ -73,6 +75,7 @@ Imagem
 
 <img width="242" height="493" alt="image" src="https://github.com/user-attachments/assets/8a546668-91b6-4c51-9adf-6a66dfcf4ccf" />
 
+
 4. Validação da Conta
 
 Após a etapa de criação de senha o usuário recebe um código via email para validar sua identidade.
@@ -91,6 +94,7 @@ Imagem
 
 <img width="245" height="488" alt="image" src="https://github.com/user-attachments/assets/74e82312-a57a-421e-a856-eaad9391072a" />
 
+
 5. Esqueceu sua Senha
 
 Se o usuário esquecer sua senha, pode solicitar a recuperação inserindo o email cadastrado.
@@ -108,6 +112,7 @@ Processo
 Imagem
 
 <img width="243" height="447" alt="image" src="https://github.com/user-attachments/assets/e1d61a45-f3bd-4443-b7dc-ef334aa2e273" />
+
 
 6. Tela Inicial / Home 
 
@@ -150,6 +155,7 @@ Botões
 Imagem
 
 <img width="247" height="547" alt="image" src="https://github.com/user-attachments/assets/e5d5d9be-c02a-4ada-ad98-e8474021d328" />
+
 
 7. Detalhes do Produto
 
@@ -199,6 +205,7 @@ Imagem
 
 <img width="307" height="689" alt="image" src="https://github.com/user-attachments/assets/2026f0ea-913a-4164-b407-2cc4af49e3f6" />
 
+
 8. Botões da Barra de Navegação
 
 8.1. Notificação
@@ -237,4 +244,189 @@ Imagem
 
 <img width="305" height="680" alt="image" src="https://github.com/user-attachments/assets/b7c0a9c1-2852-424a-bd4e-227b742c856a" />
 
-8.2. 
+
+8.2. Pedidos
+
+Está Apresentado na Tela
+
+1-Botão 
+
+-Voltar, volta para a página a qual você estava antes de abrir os detalhes do produto
+
+3-Filtro
+
+Contém
+
+-Entregue
+
+-Processando
+
+-Cancelado
+
+3-O pedido
+
+Contém
+
+-Número do pedido
+
+-Status
+
+-Data do pedido
+
+-Valor total
+
+4-Barra de navegação
+
+Botões
+
+-Notificação
+
+-Início
+
+-Pedidos
+
+-Carrinho
+
+Imagem 
+
+<img width="317" height="694" alt="image" src="https://github.com/user-attachments/assets/ce84f130-1872-4b4f-8162-93e63b2fb7e1" />
+
+
+Ao Clicar em um pedido é possível ver com mais detalhes 
+
+Apresentado na Tela
+
+1-Botão 
+
+-Voltar, volta para a página a qual você estava antes de abrir os detalhes do produto
+
+2-Número do pedido
+
+3-Cada produto que foi adicionado com valor unitário
+
+4-Valor total
+
+5-Barra de navegação
+
+Botões
+
+-Notificação
+
+-Início
+
+-Pedidos
+
+-Carrinho
+
+Imagem
+
+<img width="320" height="702" alt="image" src="https://github.com/user-attachments/assets/317209f7-4a70-45ae-a2b6-661645c83d31" />
+
+
+8.3. Carrinho
+
+Inicialmente ele estará vazio 
+
+Imagem
+
+<img width="317" height="697" alt="image" src="https://github.com/user-attachments/assets/37bd43a8-5702-414a-a0ac-160aaeafb981" />
+
+
+Ao serem adicionados produtos ao carrinho
+
+Apresentado na Tela
+
+1-Botão 
+
+-Voltar, volta para a página a qual você estava antes de abrir os detalhes do produto
+
+2-Caixas com produtos adicionados ao carrinho
+
+Contém
+
+-Imagem do produto
+
+-Nome do produto
+
+-Valor do produto
+
+-Quantidade do produto
+
+3-Botões para desconto
+
+Valores
+
+-Subtotal
+
+-Desconto
+
+-Total depois de aplicar o desconto
+
+4-Botão de Finalizar a Compra
+
+5-Barra de navegação
+
+Botões
+
+-Notificação
+
+-Início
+
+-Pedidos
+
+-Carrinho
+
+Imagem
+
+<img width="329" height="686" alt="image" src="https://github.com/user-attachments/assets/59b3b9bf-3f9c-4b75-9540-d61e0b4698bb" />
+
+
+Passa para a parte de pagamento
+
+Apresentado na Tela
+
+1-Botão 
+
+-Voltar, volta para a página a qual você estava antes de abrir os detalhes do produto
+
+2-Caixas com produtos adicionados ao carrinho
+
+Contém
+
+-Imagem do produto
+
+-Nome do produto
+
+-Valor do produto
+
+-Quantidade do produto
+
+3-Total
+
+4-Botões com opções de pagamento
+
+Opções
+
+-Cartão de Crédito ou Débito
+
+-Pix
+
+-Total depois de aplicar o desconto
+
+5-Barra de navegação
+
+Botões
+
+-Notificação
+
+-Início
+
+-Pedidos
+
+-Carrinho
+
+Imagem
+
+<img width="315" height="697" alt="image" src="https://github.com/user-attachments/assets/ce1873ad-62c1-4e80-aa35-8561e92462ca" />
+
+
