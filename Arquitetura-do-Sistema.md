@@ -3,8 +3,6 @@
 O sistema InsertCoin foi projetado com uma arquitetura modular e escalável, baseada em microsserviços para o backend e uma interface moderna desenvolvida em Node.js com Expo para o frontend.
 A comunicação entre os componentes é realizada através de APIs RESTful, garantindo integração fluida, independência entre módulos e fácil manutenção.
 
-<img width="566" height="931" alt="diagramaFinal" src="https://github.com/user-attachments/assets/235d7c40-8e2b-44a2-a291-1ef4bd2d2952" />
-
 # Componentes do Sistema
 
 ## Frontend (Node.js + Expo)
@@ -23,7 +21,7 @@ O backend é o núcleo do sistema, desenvolvido em Java, estruturado em múltipl
 
 ### Principais Services:
 
-* Greeting Service: Serviço teste, usado de inicio para testar o funcionamento dos Services
+* Gateway Service: Gerencia todas as chamadas do restante das APIs, redirecionando os mesmos.
 
 * Auth Service: Gerencia autenticação, registro e controle de acesso dos usuários.
 
@@ -31,12 +29,11 @@ O backend é o núcleo do sistema, desenvolvido em Java, estruturado em múltipl
 
 * Currency Service: Gerencia a conversão das moedas, valor dos produtos e das moedas que a plataforma suporta.
 
-### Services de Apoio:
+* Order Service: É onde a criação do pedido é feita.
 
-Config Service: Service que puxa as configurações de linguagem dentro do repositório.
+* Email Service: Envia emails para os usuários via RabbitMQ.
 
-Eureka Service: É um dos principais meios de monitorar como estão funcionando os Services, todos os Services quando são iniciados precisam se registrar nele para monitoramento.
-> Além disso, ainda existe outro host para monitoramento: http://localhost:8888/actuator
+* Discovey Service: É um dos principais meios de monitorar como estão funcionando os Services, todos os Services quando são iniciados precisam se registrar nele para monitoramento.
 
 Cada serviço se comunica por REST API e compartilha dados via PostgreSQL.
 A segurança é feita com JWT (JSON Web Token).
@@ -62,7 +59,7 @@ Implementa migrations automáticas em ambiente de desenvolvimento.
 | **Banco de Dados**       | PostgreSQL                                         | Armazenamento de dados relacionais                    |
 | **ORM**                  | Hibernate / JPA                                    | Mapeamento objeto-relacional                          |
 | **Segurança**            | JWT + Spring Security                              | Autenticação e controle de acesso                     |
-| **Monitoramento**        | Spring Boot Actuator / Prometheus / Grafana        | Observabilidade e métricas                            |
+| **Monitoramento**        | Spring Boot Actuator                               | Observabilidade e métricas                            |
 | **Controle de Versão**   | Git / GitHub                                       | Versionamento e colaboração                           |
 | **Gerenciador de Build** | Maven                                              | Compilação e gerenciamento de dependências            |
 | **Ferramentas de Teste** | JUnit / Postman / Jest (Frontend)                  | Testes unitários e de integração                      |
